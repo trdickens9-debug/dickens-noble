@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noble Education Foundation</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f9fafb;
+      color: #333;
+    }
+    header {
+      background: #0056b3;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin: 0.5rem 0 1rem;
+    }
+    nav {
+      background: #003d80;
+      display: flex;
+      justify-content: center;
+      padding: 0.5rem;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      background: url("https://images.unsplash.com/photo-1603570419029-22d63cf97a08?auto=format&fit=crop&w=1500&q=80")
+        no-repeat center/cover;
+      color: white;
+      text-align: center;
+      padding: 5rem 2rem;
+    }
+    .hero h2 {
+      font-size: 2.2rem;
+      margin-bottom: 1rem;
+    }
+    .hero button {
+      background: #ff9800;
+      border: none;
+      padding: 1rem 2rem;
+      font-size: 1rem;
+      font-weight: bold;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .hero button:hover {
+      background: #e68900;
+    }
+    section {
+      padding: 3rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .programs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .card h3 {
+      margin-top: 0;
+    }
+    footer {
+      background: #003d80;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Noble Education Foundation</h1>
+    <p>Empowering Education, Transforming Lives</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#programs">Programs</a>
+    <a href="#donate">Donate</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="hero">
+    <h2>Join us in shaping a brighter future through education</h2>
+    <button onclick="window.location.href='#donate'">Donate Now</button>
+  </div>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Noble Education Foundation is a non-profit organization dedicated to promoting access
+      to quality education for underprivileged children and youth. We believe that education
+      is the foundation of empowerment and long-lasting change.
+    </p>
+  </section>
+
+  <section id="programs">
+    <h2>Our Programs</h2>
+    <div class="programs">
+      <div class="card">
+        <h3>Scholarship Program</h3>
+        <p>Providing financial support to students from disadvantaged backgrounds.</p>
+      </div>
+      <div class="card">
+        <h3>Community Learning</h3>
+        <p>Setting up learning centers to reach rural and marginalized communities.</p>
+      </div>
+      <div class="card">
+        <h3>Teacher Training</h3>
+        <p>Equipping educators with modern skills to improve classroom learning.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="donate">
+    <h2>Support Our Mission</h2>
+    <p>
+      Your donation helps us expand educational opportunities and transform lives. 
+      Every contribution counts.  
+    </p>
+    <button onclick="window.location.href='https://flutterwave.com/'">
+      Donate Securely
+    </button>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@nobleeducationfoundation.org</p>
+    <p>Phone: +256 700 000 000</p>
+    <p>Location: Kampala, Uganda</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Noble Education Foundation. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
